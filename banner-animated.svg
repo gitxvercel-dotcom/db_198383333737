@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="400" viewBox="0 0 1200 400">
+<defs>
+<linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+<stop offset="0" stop-color="#07130c"/><stop offset=".55" stop-color="#0b2417"/><stop offset="1" stop-color="#123d24"/>
+<animate attributeName="x1" values="0;0.3;0" dur="6s" repeatCount="indefinite"/>
+<animate attributeName="x2" values="1;0.7;1" dur="6s" repeatCount="indefinite"/>
+</linearGradient>
+<linearGradient id="shine" x1="0" x2="1"><stop offset="0" stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".18"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
+<filter id="glow"><feGaussianBlur stdDeviation="8" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<clipPath id="clip"><rect width="1200" height="400" rx="28"/></clipPath>
+<style>
+.title{font:800 64px Inter,Arial,sans-serif;fill:#fff}
+.sub{font:400 26px Inter,Arial,sans-serif;fill:#a7b8ad}
+.tag{font:700 24px Inter,Arial,sans-serif;letter-spacing:4px;fill:#25d366}
+.code{font:400 19px ui-monospace,Consolas,monospace;fill:#d1fae5}
+.float{animation:float 3.5s ease-in-out infinite}
+.pulse{animation:pulse 2.4s ease-in-out infinite;transform-origin:178px 193px}
+.fade{animation:fade 1s ease both}.d1{animation-delay:.15s}.d2{animation-delay:.3s}.d3{animation-delay:.45s}
+@keyframes float{0%,100%{transform:translateY(0)}50%{transform:translateY(-14px)}}
+@keyframes pulse{0%,100%{transform:scale(1)}50%{transform:scale(1.06)}}
+@keyframes fade{from{opacity:0;transform:translateY(18px)}to{opacity:1;transform:translateY(0)}}
+.dot{animation:blink 1.2s infinite}.dot:nth-child(2){animation-delay:.2s}.dot:nth-child(3){animation-delay:.4s}
+@keyframes blink{0%,100%{opacity:.25}50%{opacity:1}}
+</style></defs>
+<g clip-path="url(#clip)">
+<rect width="1200" height="400" fill="url(#bg)"/>
+<g fill="#25d366">
+<circle cx="1050" cy="40" r="280" opacity=".10"><animate attributeName="r" values="260;300;260" dur="5s" repeatCount="indefinite"/></circle>
+<circle cx="1050" cy="40" r="190" opacity=".12"><animate attributeName="r" values="175;205;175" dur="4s" repeatCount="indefinite"/></circle>
+<circle cx="1080" cy="360" r="120" opacity=".08"><animate attributeName="cy" values="360;330;360" dur="4.5s" repeatCount="indefinite"/></circle>
+</g>
+<g fill="#25d366" opacity=".7">
+<circle cx="760" cy="70" r="4"><animate attributeName="cy" values="70;45;70" dur="3s" repeatCount="indefinite"/></circle>
+<circle cx="900" cy="300" r="5"><animate attributeName="cy" values="300;270;300" dur="3.6s" repeatCount="indefinite"/></circle>
+<circle cx="620" cy="330" r="3"><animate attributeName="cy" values="330;305;330" dur="2.8s" repeatCount="indefinite"/></circle>
+<circle cx="1020" cy="180" r="4"><animate attributeName="cy" values="180;150;180" dur="3.2s" repeatCount="indefinite"/></circle>
+</g>
+<g class="float"><g class="pulse" filter="url(#glow)">
+<circle cx="178" cy="193" r="88" fill="#25d366"/>
+<circle cx="178" cy="193" r="53" fill="#0a1a10"/>
+<path d="M140 230 L125 262 L165 246 Z" fill="#0a1a10"/>
+</g></g>
+<text x="320" y="128" class="tag fade">WHATSAPP • BAILEYS • NPM</text>
+<text x="315" y="198" class="title fade d1">@sahan-ofc/baileys</text>
+<text x="320" y="248" class="sub fade d2">Fast • Lightweight • Multi-Device WhatsApp API</text>
+<g class="fade d3">
+<rect x="320" y="282" width="370" height="46" rx="23" fill="#12291c" stroke="#25d366"/>
+<text x="345" y="312" class="code">npm i @sahan-ofc/baileys</text>
+<g fill="#25d366"><circle class="dot" cx="655" cy="305" r="4"/><circle class="dot" cx="668" cy="305" r="4"/><circle class="dot" cx="681" cy="305" r="4"/></g>
+</g>
+<rect x="-400" y="0" width="350" height="400" fill="url(#shine)" transform="skewX(-20)">
+<animate attributeName="x" values="-400;1450;1450" keyTimes="0;.55;1" dur="4.5s" repeatCount="indefinite"/>
+</rect>
+</g>
+<rect width="1198" height="398" x="1" y="1" rx="27" fill="none" stroke="#25d366" stroke-opacity=".35"/>
+</svg>
